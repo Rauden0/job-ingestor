@@ -1,0 +1,59 @@
+[
+  {
+    "id": "e827dcc56072",
+    "friendly_id": "e827dcc56072-customer-success-agent",
+    "name": "Customer Success Agent",
+    "url": "https://jobs.breezy.hr/p/e827dcc56072-customer-success-agent",
+    "published_date": "2026-11-20T20:06:01.306Z",
+    "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+    },
+    "location": {
+      "id": "42f8229dddec",
+      "country": {
+        "name": "United States",
+        "id": "US"
+      },
+      "state": {
+        "id": "FL",
+        "name": "Florida"
+      },
+      "primary": true,
+      "is_remote": true,
+      "remote_details": {
+        "value": "remote",
+        "label": "Fully remote, no location restrictions"
+      },
+      "name": "United States"
+    },
+    "department": "",
+    "salary": "$45,000 / year",
+    "company": {
+      "name": "Breezy HR",
+      "logo_url": "https://nimble-media.s3.amazonaws.com/attachments/cd349/breezy_mark.png",
+      "friendly_id": "jobs",
+      "isMultipleLocationsEnabled": true
+    },
+    "locations": [
+      {
+        "id": "42f8229dddec",
+        "country": {
+          "name": "United States",
+          "id": "US"
+        },
+        "state": {
+          "id": "FL",
+          "name": "Florida"
+        },
+        "primary": true,
+        "is_remote": true,
+        "remote_details": {
+          "value": "remote",
+          "label": "Fully remote, no location restrictions"
+        },
+        "name": "FL, US"
+      }
+    ]
+  }
+]

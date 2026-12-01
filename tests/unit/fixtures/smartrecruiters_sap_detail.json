@@ -1,0 +1,172 @@
+{
+  "id": "744000164249159",
+  "name": "Data Scientist - Agentic AI",
+  "uuid": "45563b67-869a-4d7a-93ec-a6e2120e9b54",
+  "jobId": "6cfc894a-a831-40f3-bf58-36fd5329149e",
+  "jobAdId": "9e5c0dcb-5cab-4490-b05e-0e30a0c1bbcf",
+  "defaultJobAd": true,
+  "refNumber": "REF3972O",
+  "company": {
+    "name": "SAP IT Business Systeme",
+    "identifier": "SAPITBusinessSysteme"
+  },
+  "location": {
+    "city": "Brno",
+    "country": "cz",
+    "address": "Holandska 6/8",
+    "remote": false,
+    "hybrid": true,
+    "fullLocation": "Brno, , Czechia"
+  },
+  "customField": [
+    {
+      "fieldId": "6accb6314aaa18f9b07f9339",
+      "fieldLabel": "Hiring Type",
+      "valueId": "4983",
+      "valueLabel": "Both internal & external"
+    },
+    {
+      "fieldId": "6a9ac0cdf0e724a80332af6e",
+      "fieldLabel": "Global Grade",
+      "valueId": "241",
+      "valueLabel": "D1-25"
+    },
+    {
+      "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+      "fieldLabel": "Global Job ID",
+      "valueId": "1198954838",
+      "valueLabel": "Data and Applied Scientist"
+    },
+    {
+      "fieldId": "6a9ac0c842e9ba76e8595a6f",
+      "fieldLabel": "Business Level 1-a",
+      "valueId": "1667389647",
+      "valueLabel": "Autonomous Suite"
+    },
+    {
+      "fieldId": "6a9ac0c7653c03846d2870bc",
+      "fieldLabel": "Board Area",
+      "valueId": "1239508669",
+      "valueLabel": "Product & Engineering"
+    },
+    {
+      "fieldId": "69cf81dba97171379dbdd0b8",
+      "fieldLabel": "Brands",
+      "valueId": "default",
+      "valueLabel": "SAP IT Business Systeme"
+    },
+    {
+      "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+      "fieldLabel": "Global Job Profile",
+      "valueId": "1199016947",
+      "valueLabel": "Data and Applied Scientist"
+    },
+    {
+      "fieldId": "COUNTRY",
+      "fieldLabel": "Country/Region",
+      "valueId": "cz",
+      "valueLabel": "Czechia"
+    },
+    {
+      "fieldId": "6a9ac0c6a79e1f0392703755",
+      "fieldLabel": "Personnel Area/Subarea",
+      "valueId": "3440",
+      "valueLabel": "Brno"
+    },
+    {
+      "fieldId": "6a9ac0bf9489476060d006af",
+      "fieldLabel": "Functional Area",
+      "valueId": "1198955652",
+      "valueLabel": "Development"
+    },
+    {
+      "fieldId": "6a9ac0be781ff3e3ea508594",
+      "fieldLabel": "Requisition Status",
+      "valueId": "1878080",
+      "valueLabel": "Open"
+    },
+    {
+      "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+      "fieldLabel": "Job Family",
+      "valueId": "1198954655",
+      "valueLabel": "Data and Applied Science"
+    },
+    {
+      "fieldId": "6a9abcd6f0e724a80332af6d",
+      "fieldLabel": "Planning Employment Type",
+      "valueId": "3103",
+      "valueLabel": "Regular Full Time"
+    },
+    {
+      "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+      "fieldLabel": "Career Level",
+      "valueId": "5662",
+      "valueLabel": "Specialist (T2)"
+    },
+    {
+      "fieldId": "6a9ac0ccab750eaad7fabd8c",
+      "fieldLabel": "Grade Level",
+      "valueId": "1198577324",
+      "valueLabel": "Level 3"
+    },
+    {
+      "fieldId": "6a9ac0c3e2d1d37a88c78add",
+      "fieldLabel": "Company",
+      "valueId": "1198546916",
+      "valueLabel": "SAP CR spol. s r.o."
+    },
+    {
+      "fieldId": "6a9ac0c9e697abe36b3967ff",
+      "fieldLabel": "Department/Team",
+      "valueId": "1877017662",
+      "valueLabel": "Private Cloud Cross Tech & Arch CZ"
+    }
+  ],
+  "releasedDate": "2026-11-30T08:57:58.888Z",
+  "postingUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164249159-data-scientist-agentic-ai",
+  "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164249159-data-scientist-agentic-ai?oga=true",
+  "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/SAPITBusinessSysteme/publication/45563b67-869a-4d7a-93ec-a6e2120e9b54?dcr_ci=SAPITBusinessSysteme",
+  "jobAd": {
+    "sections": {
+      "companyDescription": {
+        "title": "Company Description",
+        "text": ""
+      },
+      "jobDescription": {
+        "title": "Job Description",
+        "text": "<p>Job Description: shortened for the fixture.</p>"
+      },
+      "qualifications": {
+        "title": "Qualifications",
+        "text": ""
+      },
+      "additionalInformation": {
+        "title": "Additional Information",
+        "text": "<p>Additional Information: shortened for the fixture.</p>"
+      }
+    }
+  },
+  "active": true,
+  "visibility": "PUBLIC",
+  "industry": {
+    "id": "it_and_services",
+    "label": "Information Technology And Services"
+  },
+  "function": {
+    "id": "engineering",
+    "label": "Engineering"
+  },
+  "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+  },
+  "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+  },
+  "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+  }
+}

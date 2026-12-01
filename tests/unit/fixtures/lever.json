@@ -1,0 +1,76 @@
+[
+  {
+    "additionalPlain": "Shortened for the fixture.",
+    "additional": "<div>Shortened for the fixture.</div>",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Engineering",
+      "location": "Stockholm",
+      "team": "Platform",
+      "allLocations": [
+        "Stockholm",
+        "London"
+      ]
+    },
+    "createdAt": 1790590791162,
+    "descriptionPlain": "Shortened for the fixture.",
+    "description": "<div><p>Shortened for the fixture.</p></div>",
+    "id": "186b763a-2a61-4563-8813-ff6b40c9c8a7",
+    "lists": [
+      {
+        "text": "What You'll Do",
+        "content": "<li>Shortened for the fixture.</li>"
+      },
+      {
+        "text": "Who You Are",
+        "content": "<li>Shortened for the fixture.</li>"
+      }
+    ],
+    "text": "Backend Engineer - Data Platform",
+    "country": "SE",
+    "workplaceType": "hybrid",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "<div><p>Shortened for the fixture.</p></div>",
+    "descriptionBodyPlain": "Shortened for the fixture.",
+    "hostedUrl": "https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7",
+    "applyUrl": "https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7/apply"
+  },
+  {
+    "additionalPlain": "Shortened for the fixture.",
+    "additional": "<div>Shortened for the fixture.</div>",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Operations and Business Support",
+      "location": "New York, NY",
+      "team": "Platform",
+      "allLocations": [
+        "New York, NY",
+        "San Francisco, CA"
+      ]
+    },
+    "createdAt": 1792767393133,
+    "descriptionPlain": "Shortened for the fixture.",
+    "description": "<div><p>Shortened for the fixture.</p></div>",
+    "id": "cf13d272-92ac-407d-89bf-7f20d20f7961",
+    "lists": [
+      {
+        "text": "What You'll Do",
+        "content": "<li>Shortened for the fixture.</li>"
+      },
+      {
+        "text": "Who You Are",
+        "content": "<li>Shortened for the fixture.</li>"
+      }
+    ],
+    "text": "Account Executive - Enterprise, Spotify Technology",
+    "country": "US",
+    "workplaceType": "remote",
+    "opening": "",
+    "openingPlain": "",
+    "descriptionBody": "<div><p>Shortened for the fixture.</p></div>",
+    "descriptionBodyPlain": "Shortened for the fixture.",
+    "hostedUrl": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961",
+    "applyUrl": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961/apply"
+  }
+]

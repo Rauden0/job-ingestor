@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Jobs</title>
+    <item>
+      <title>Frontend Developer</title>
+      <link>https://acme.cz/jobs/1</link>
+      <guid>job-1</guid>
+      <description>short</description>
+      <content:encoded><![CDATA[<p>Full text</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No link</title>
+    </item>
+  </channel>
+</rss>

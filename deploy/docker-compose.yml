@@ -1,0 +1,108 @@
+name: job-ingestor-${DEPLOY_ENV:?set DEPLOY_ENV in .env}
+
+# Every app service reads .env and blanks, under `environment`, the secrets it has no use
+# for: the ingest token stays on the repeater, ADMIN_API_KEY on the api, the broker's URL on
+# the workers.
+#
+# No privilege gain (NO_NEW_PRIVILEGES=false only on a host whose runc refuses every exec
+# under it), no Linux capabilities, read-only root file system.
+x-app: &app
+  image: ${IMAGE:?}:${IMAGE_TAG:?}
+  restart: unless-stopped
+  # an init as PID 1: forwards SIGTERM and reaps orphans
+  init: true
+  # above SHUTDOWN_TIMEOUT_S (30 s): a stopping worker finishes what it has begun
+  stop_grace_period: 45s
+  env_file: .env
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:${NO_NEW_PRIVILEGES:-true}"]
+  depends_on:
+    postgres: { condition: service_healthy }
+
+# A worker touches this file every 5 s while its channels to the broker are open
+x-heartbeat: &heartbeat
+  test: ["CMD", "python", "-c", "import os, sys, time; sys.exit(time.time() - os.path.getmtime('/tmp/job-ingestor.heartbeat') > 30)"]
+  interval: 15s
+  timeout: 5s
+  retries: 3
+  start_period: 30s
+
+services:
+  postgres:
+    image: postgres:16@sha256:a35ec42526e3c522eb13b4d82eddaee875d0ac6ca9eb5cc5607e412854478c71
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:${NO_NEW_PRIVILEGES:-true}"]
+    environment:
+      POSTGRES_USER: ingestor
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_DB: ingestor
+    volumes: [pgdata:/var/lib/postgresql/data]
+    networks: [db]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ingestor"]
+      interval: 5s
+      retries: 10
+
+  migrate:
+    <<: *app
+    restart: "no"
+    profiles: [migrate]
+    # alembic upgrade head, skipped when a newer release has migrated the database (a rollback)
+    command: ["job-ingestor", "migrate"]
+    environment: { AMQP_URL: "", JOBMATCHER_INGEST_TOKEN: "", ADMIN_API_KEY: "", POSTGRES_PASSWORD: "" }
+    networks: [db]
+
+  api:
+    <<: *app
+    command: ["job-ingestor", "api"]
+    environment: { AMQP_URL: "", JOBMATCHER_INGEST_TOKEN: "", POSTGRES_PASSWORD: "" }
+    # db, plus egress for POST /sources/discover; never on jobs
+    networks: [db, egress]
+    ports: ["127.0.0.1:${API_PORT:-8001}:8001"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/readyz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  planner:
+    <<: *app
+    command: ["job-ingestor", "planner"]
+    environment: { JOBMATCHER_INGEST_TOKEN: "", ADMIN_API_KEY: "", POSTGRES_PASSWORD: "" }
+    healthcheck: *heartbeat
+    networks: [db, jobs]
+
+  crawler:
+    <<: *app
+    command: ["job-ingestor", "crawler"]
+    environment: { JOBMATCHER_INGEST_TOKEN: "", ADMIN_API_KEY: "", POSTGRES_PASSWORD: "" }
+    healthcheck: *heartbeat
+    # fetches arbitrary URLs: internet through egress; jobs only for the broker
+    networks: [db, egress, jobs]
+    deploy:
+      replicas: ${CRAWLER_REPLICAS:-2}
+
+  repeater:
+    <<: *app
+    command: ["job-ingestor", "repeater"]
+    environment: { ADMIN_API_KEY: "", POSTGRES_PASSWORD: "" }
+    healthcheck: *heartbeat
+    # jobs for the broker and JobMatcher's API; db to forget the fingerprint of a posting it
+    # dead-letters, so the next crawl sends that posting again
+    networks: [db, jobs]
+
+volumes:
+  pgdata:
+
+networks:
+  # no route out: Postgres and everything that only needs it
+  db:
+    internal: true
+  # internet access for the processes that fetch remote pages
+  egress: {}
+  jobs:
+    name: jobs-${DEPLOY_ENV}
+    external: true

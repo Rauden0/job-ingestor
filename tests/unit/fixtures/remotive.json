@@ -1,0 +1,67 @@
+{
+  "00-warning": "Remotive main domain moved to remotive.com ! Please make your API calls on remotive.com/api/remote-jobs instead of remotive.io now ;) Legacy endpoint remotive.io/api/remote-jobs will be terminated in June 2022. Thank you!",
+  "0-legal-notice": "Legal warning - Hey, thanks for using Remotive's API, we appreciate it! Please note that API documentation and access is",
+  "job-count": 2,
+  "total-job-count": 2,
+  "jobs": [
+    {
+      "id": 2091179,
+      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "title": "WordPress Theme & Plugin Developer",
+      "company_name": "Steward Web Development",
+      "company_logo": "https://remotive.com/job/2091179/logo",
+      "category": "Software Development",
+      "tags": [
+        "fullstack",
+        "wordpress",
+        "OOP",
+        "themes"
+      ],
+      "job_type": "contract",
+      "publication_date": "2026-11-24T10:31:32",
+      "candidate_required_location": "Americas, LATAM, Canada, USA timezones",
+      "salary": "$57K - $67K",
+      "description": "<p>Shortened for the fixture.</p>"
+    },
+    {
+      "id": 2069746,
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company_name": "Mitre Media",
+      "company_logo": "https://remotive.com/job/2069746/logo",
+      "category": "Software Development",
+      "tags": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch",
+        "fullstack",
+        "html",
+        "javascript",
+        "kubernetes",
+        "postgresql",
+        "react",
+        "ror",
+        "ruby/rails",
+        "AI/ML",
+        "CAD",
+        "advertising",
+        "Redis",
+        "ES6",
+        "web applications",
+        "MySQL",
+        "NLP",
+        "fintech",
+        "Micro services",
+        "github",
+        "system architecture"
+      ],
+      "job_type": "full_time",
+      "publication_date": "2026-11-14T20:33:53",
+      "candidate_required_location": "USA, Canada, USA timezones",
+      "salary": "$170k - $200k",
+      "description": "<p>Shortened for the fixture.</p>",
+      "company_logo_url": "https://remotive.com/job/2069746/logo"
+    }
+  ]
+}

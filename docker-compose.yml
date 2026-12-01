@@ -1,0 +1,72 @@
+services:
+  postgres:
+    image: postgres:16@sha256:a35ec42526e3c522eb13b4d82eddaee875d0ac6ca9eb5cc5607e412854478c71
+    environment:
+      POSTGRES_USER: ingestor
+      POSTGRES_PASSWORD: ingestor
+      POSTGRES_DB: ingestor
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ingestor"]
+      interval: 5s
+      retries: 10
+
+  migrate:
+    build: .
+    image: job-ingestor:latest
+    env_file: .env
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  api:
+    image: job-ingestor:latest
+    init: true
+    restart: unless-stopped
+    env_file: .env
+    ports: ["127.0.0.1:8001:8001"]
+    command: ["job-ingestor", "api"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/readyz', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  planner:
+    image: job-ingestor:latest
+    init: true
+    stop_grace_period: 45s
+    restart: unless-stopped
+    env_file: .env
+    command: ["job-ingestor", "planner"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  crawler:
+    image: job-ingestor:latest
+    init: true
+    stop_grace_period: 45s
+    restart: unless-stopped
+    env_file: .env
+    command: ["job-ingestor", "crawler"]
+    deploy:
+      replicas: 2
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  repeater:
+    image: job-ingestor:latest
+    init: true
+    stop_grace_period: 45s
+    restart: unless-stopped
+    env_file: .env
+    command: ["job-ingestor", "repeater"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+volumes:
+  pgdata:

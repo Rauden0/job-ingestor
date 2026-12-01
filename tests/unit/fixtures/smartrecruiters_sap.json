@@ -1,0 +1,907 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 6,
+  "content": [
+    {
+      "id": "744000164270375",
+      "name": "Senior Adoption Strategy Manager – AI Expertise",
+      "uuid": "1b08a7cb-a76f-4cd0-81ac-92f4e69e10a0",
+      "jobAdId": "0f88d717-c017-4fdf-a5ee-35bc88d220db",
+      "defaultJobAd": true,
+      "refNumber": "REF6219E",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-30T10:59:27.770Z",
+      "location": {
+        "city": "Riyadh",
+        "country": "sa",
+        "address": "Nakheel ,Pr. Turki Al Awwal Road, Riyadh, Saudi Arabia",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Riyadh, , Saudi Arabia"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "information_technology",
+        "label": "Information Technology"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4982",
+          "valueLabel": "Internal"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "288",
+          "valueLabel": "P1-28"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1236770161",
+          "valueLabel": "Senior Services Engagement Engineer"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1646742982",
+          "valueLabel": "CRO Americas and Business Suite"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1199019749",
+          "valueLabel": "Customer Success"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1198956007",
+          "valueLabel": "Senior Engagement Engineer"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "sa",
+          "valueLabel": "Saudi Arabia"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3702",
+          "valueLabel": "Riyadh ITCC"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198958655",
+          "valueLabel": "Services"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1236770144",
+          "valueLabel": "Services Engagement"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3103",
+          "valueLabel": "Regular Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "5663",
+          "valueLabel": "Senior (T3)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577408",
+          "valueLabel": "Level 3"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546940",
+          "valueLabel": "SAP KSA SW Sales LLC"
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1640514748",
+          "valueLabel": "Global SAP Business Suite CSM"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164270375",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000164249159",
+      "name": "Data Scientist - Agentic AI",
+      "uuid": "45563b67-869a-4d7a-93ec-a6e2120e9b54",
+      "jobAdId": "9e5c0dcb-5cab-4490-b05e-0e30a0c1bbcf",
+      "defaultJobAd": true,
+      "refNumber": "REF3972O",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-30T08:57:58.888Z",
+      "location": {
+        "city": "Brno",
+        "country": "cz",
+        "address": "Holandska 6/8",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Brno, , Czechia"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "engineering",
+        "label": "Engineering"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4983",
+          "valueLabel": "Both internal & external"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "241",
+          "valueLabel": "D1-25"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1198954838",
+          "valueLabel": "Data and Applied Scientist"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1667389647",
+          "valueLabel": "Autonomous Suite"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1239508669",
+          "valueLabel": "Product & Engineering"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1199016947",
+          "valueLabel": "Data and Applied Scientist"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "cz",
+          "valueLabel": "Czechia"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3440",
+          "valueLabel": "Brno"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198955652",
+          "valueLabel": "Development"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1198954655",
+          "valueLabel": "Data and Applied Science"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3103",
+          "valueLabel": "Regular Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "5662",
+          "valueLabel": "Specialist (T2)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577324",
+          "valueLabel": "Level 3"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546916",
+          "valueLabel": "SAP CR spol. s r.o."
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1877017662",
+          "valueLabel": "Private Cloud Cross Tech & Arch CZ"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164249159",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000164272749",
+      "name": "Senior Adoption Strategy Manager",
+      "uuid": "08fc629e-616a-4706-b65e-1a0bed5fc2de",
+      "jobAdId": "4eecaec6-b071-496d-b867-293a3d567edd",
+      "defaultJobAd": true,
+      "refNumber": "REF5353K",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-30T10:55:51.363Z",
+      "location": {
+        "city": "'s-Hertogenbosch",
+        "region": "NB",
+        "country": "nl",
+        "address": "Amerikastraat 10",
+        "postalCode": "5232 BE",
+        "remote": false,
+        "hybrid": true,
+        "latitude": "51.7127169",
+        "longitude": "5.3394714",
+        "fullLocation": "'s-Hertogenbosch, NB, Netherlands"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "engineering",
+        "label": "Engineering"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "mid_senior_level",
+        "label": "Mid-Senior Level"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4983",
+          "valueLabel": "Both internal & external"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "280",
+          "valueLabel": "P1-22"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1236770161",
+          "valueLabel": "Senior Services Engagement Engineer"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1646742982",
+          "valueLabel": "CRO Americas and Business Suite"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1199019749",
+          "valueLabel": "Customer Success"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1198956007",
+          "valueLabel": "Senior Engagement Engineer"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "nl",
+          "valueLabel": "Netherlands"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3128",
+          "valueLabel": "'s-Hertogenbosch"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198958655",
+          "valueLabel": "Services"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1236770144",
+          "valueLabel": "Services Engagement"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3103",
+          "valueLabel": "Regular Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "5663",
+          "valueLabel": "Senior (T3)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577402",
+          "valueLabel": "Level 3"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546892",
+          "valueLabel": "SAP Nederland BV"
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1640514748",
+          "valueLabel": "Global SAP Business Suite CSM"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164272749",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000164058979",
+      "name": "SAP iXp Intern - IT End-User Support Associate (limited full-time)",
+      "uuid": "f6ec061a-5228-4417-a284-3fa7543fc0ea",
+      "jobAdId": "281d97b1-7167-42d9-aee7-c0d579196710",
+      "defaultJobAd": true,
+      "refNumber": "REF5624D",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-27T15:17:55.932Z",
+      "location": {
+        "city": "Prague",
+        "country": "cz",
+        "address": "Bucharova 2817/11",
+        "postalCode": "158 00",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Prague, , Czechia"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "information_technology",
+        "label": "Information Technology"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "associate",
+        "label": "Associate"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4983",
+          "valueLabel": "Both internal & external"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "347",
+          "valueLabel": "XX-00"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1198967965",
+          "valueLabel": "Diploma Student / Intern"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1646742923",
+          "valueLabel": "Corporate Processes & IT"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1646742890",
+          "valueLabel": "Strategy & Operations"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1199020215",
+          "valueLabel": "iXp Intern"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "cz",
+          "valueLabel": "Czechia"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3303",
+          "valueLabel": "Prague - Metronom"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198953160",
+          "valueLabel": "* Non Headcount Relevant Jobs"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1199015657",
+          "valueLabel": "Non Headcount Relevant Jobs"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3101",
+          "valueLabel": "Limited Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "35497",
+          "valueLabel": "Not Applicable (NA)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577541",
+          "valueLabel": "Non HC-relevant"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546953",
+          "valueLabel": "SAP Services s.r.o."
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1635595811",
+          "valueLabel": "Deal Support CoE L2C EU/AS"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164058979",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000164019039",
+      "name": "SAP iXp Intern - Recruiting Associate (Tech TD) (limited full-time)",
+      "uuid": "ac06180b-ecf0-4f0d-b641-d9d5fc422539",
+      "jobAdId": "c765b788-04e2-4ee3-8e53-610c87054584",
+      "defaultJobAd": true,
+      "refNumber": "REF3475V",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-27T11:56:30.796Z",
+      "location": {
+        "city": "Prague",
+        "country": "cz",
+        "address": "Bucharova 2817/11",
+        "postalCode": "158 00",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Prague, , Czechia"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "human_resources",
+        "label": "Human Resources"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "internship",
+        "label": "Internship"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4983",
+          "valueLabel": "Both internal & external"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "347",
+          "valueLabel": "XX-00"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1198967965",
+          "valueLabel": "Diploma Student / Intern"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1198956060",
+          "valueLabel": "Talent Discovery"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1198956044",
+          "valueLabel": "People & Culture"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1199020215",
+          "valueLabel": "iXp Intern"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "cz",
+          "valueLabel": "Czechia"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3303",
+          "valueLabel": "Prague - Metronom"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198953160",
+          "valueLabel": "* Non Headcount Relevant Jobs"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1199015657",
+          "valueLabel": "Non Headcount Relevant Jobs"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3101",
+          "valueLabel": "Limited Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "35497",
+          "valueLabel": "Not Applicable (NA)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577541",
+          "valueLabel": "Non HC-relevant"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546953",
+          "valueLabel": "SAP Services s.r.o."
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1199373540",
+          "valueLabel": "TD Tech - Germany"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164019039",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    },
+    {
+      "id": "744000164271738",
+      "name": "Datacenter Operations Senior Specialist – DCO/ IT Technology Services Senior Specialist (f/m/d)",
+      "uuid": "9f2ac5c1-2c4e-4ed7-9ca2-205208682cb7",
+      "jobAdId": "a3899c7d-de31-4c33-84e8-a1c07d767b04",
+      "defaultJobAd": false,
+      "refNumber": "REF4391H",
+      "company": {
+        "identifier": "SAPITBusinessSysteme",
+        "name": "SAP IT Business Systeme"
+      },
+      "releasedDate": "2026-11-30T10:51:06.247Z",
+      "location": {
+        "city": "Eschborn",
+        "country": "de",
+        "address": "Frankfurter Straße 1",
+        "remote": false,
+        "hybrid": true,
+        "fullLocation": "Eschborn, , Germany"
+      },
+      "industry": {
+        "id": "it_and_services",
+        "label": "Information Technology And Services"
+      },
+      "department": {},
+      "function": {
+        "id": "information_technology",
+        "label": "Information Technology"
+      },
+      "typeOfEmployment": {
+        "id": "permanent",
+        "label": "Full-time"
+      },
+      "experienceLevel": {
+        "id": "not_applicable",
+        "label": "Not Applicable"
+      },
+      "customField": [
+        {
+          "fieldId": "6accb6314aaa18f9b07f9339",
+          "fieldLabel": "Hiring Type",
+          "valueId": "4983",
+          "valueLabel": "Both internal & external"
+        },
+        {
+          "fieldId": "6a9ac0cdf0e724a80332af6e",
+          "fieldLabel": "Global Grade",
+          "valueId": "242",
+          "valueLabel": "D1-26"
+        },
+        {
+          "fieldId": "6a9ac0c1f8267f5d9bb9e690",
+          "fieldLabel": "Global Job ID",
+          "valueId": "1198958845",
+          "valueLabel": "IT Technology Services Senior Specialist"
+        },
+        {
+          "fieldId": "6a9ac0c842e9ba76e8595a6f",
+          "fieldLabel": "Business Level 1-a",
+          "valueId": "1220396201",
+          "valueLabel": "Global Cloud Operations"
+        },
+        {
+          "fieldId": "6a9ac0c7653c03846d2870bc",
+          "fieldLabel": "Board Area",
+          "valueId": "1537762649",
+          "valueLabel": "Customer Services & Delivery"
+        },
+        {
+          "fieldId": "69cf81dba97171379dbdd0b8",
+          "fieldLabel": "Brands",
+          "valueId": "default",
+          "valueLabel": "SAP IT Business Systeme"
+        },
+        {
+          "fieldId": "6a9ac0c25f8424f0ebbf94e8",
+          "fieldLabel": "Global Job Profile",
+          "valueId": "1198955990",
+          "valueLabel": "IT Technology Senior Consultant"
+        },
+        {
+          "fieldId": "COUNTRY",
+          "fieldLabel": "Country/Region",
+          "valueId": "de",
+          "valueLabel": "Germany"
+        },
+        {
+          "fieldId": "6a9ac0c6a79e1f0392703755",
+          "fieldLabel": "Personnel Area/Subarea",
+          "valueId": "3886",
+          "valueLabel": "Eschborn"
+        },
+        {
+          "fieldId": "6a9ac0bf9489476060d006af",
+          "fieldLabel": "Functional Area",
+          "valueId": "1198953144",
+          "valueLabel": "Information Technology"
+        },
+        {
+          "fieldId": "6a9ac0be781ff3e3ea508594",
+          "fieldLabel": "Requisition Status",
+          "valueId": "1878080",
+          "valueLabel": "Open"
+        },
+        {
+          "fieldId": "6a9ac0c02a8f1452bc59ffe4",
+          "fieldLabel": "Job Family",
+          "valueId": "1198958661",
+          "valueLabel": "IT Technology Services"
+        },
+        {
+          "fieldId": "6a9abcd6f0e724a80332af6d",
+          "fieldLabel": "Planning Employment Type",
+          "valueId": "3103",
+          "valueLabel": "Regular Full Time"
+        },
+        {
+          "fieldId": "6a9ac0cfe99c8b423fc9e1bd",
+          "fieldLabel": "Career Level",
+          "valueId": "5663",
+          "valueLabel": "Senior (T3)"
+        },
+        {
+          "fieldId": "6a9ac0ccab750eaad7fabd8c",
+          "fieldLabel": "Grade Level",
+          "valueId": "1198577328",
+          "valueLabel": "Level 1"
+        },
+        {
+          "fieldId": "6a9ac0c3e2d1d37a88c78add",
+          "fieldLabel": "Company",
+          "valueId": "1198546889",
+          "valueLabel": "SAP SE"
+        },
+        {
+          "fieldId": "6a9ac0c9e697abe36b3967ff",
+          "fieldLabel": "Department/Team",
+          "valueId": "1822985146",
+          "valueLabel": "DLS CIS B&DM DCM EU COLO"
+        }
+      ],
+      "visibility": "PUBLIC",
+      "ref": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings/744000164271738",
+      "language": {
+        "code": "en",
+        "label": "English",
+        "labelNative": "English (US)"
+      }
+    }
+  ]
+}

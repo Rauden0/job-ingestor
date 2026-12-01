@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "id": "591998",
+      "benefits": "<div><!--block-->Here's what you get:</div><ul><li><!--block-->Equity</li></ul>",
+      "benefits_header": "What we offer",
+      "compensation": null,
+      "compensation_minimum": null,
+      "compensation_maximum": null,
+      "compensation_currency": null,
+      "compensation_frequency": null,
+      "compensation_visible": false,
+      "deadline_at": null,
+      "description": "<div><!--block-->About the role: shortened for the fixture.</div>",
+      "employment_type": "full_time",
+      "employment_type_text": "Full Time",
+      "key_responsibilities": "<ul><li><!--block-->Own design end to end</li></ul>",
+      "key_responsibilities_header": "What you'll do",
+      "reporting_to": "Head of Design",
+      "skills_knowledge_expertise": "<ul><li><!--block-->Design of complex B2B software</li></ul>",
+      "skills_knowledge_expertise_header": "What you'll bring",
+      "title": "Staff Product Designer",
+      "url": "https://workwithus.pinpointhq.com/en/postings/fa79e602-e5a1-4ee7-9cee-3bb2a13eb20a",
+      "path": "/en/postings/fa79e602-e5a1-4ee7-9cee-3bb2a13eb20a",
+      "workplace_type": "remote",
+      "workplace_type_text": "Fully remote",
+      "job": {
+        "id": "592098",
+        "requisition_id": "PIN-0412",
+        "department": {
+          "id": "1032",
+          "name": "Design"
+        },
+        "division": null,
+        "structure_custom_group_one": null
+      },
+      "location": {
+        "id": "283",
+        "city": "London",
+        "name": "Remote",
+        "postal_code": null,
+        "province": "London",
+        "street_address": null
+      }
+    }
+  ]
+}

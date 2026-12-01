@@ -1,0 +1,44 @@
+[
+  {
+    "additional": "<div>We offer a meal allowance.</div>",
+    "additionalPlain": "We offer a meal allowance.",
+    "categories": {
+      "commitment": "Full-time",
+      "department": "Care",
+      "location": "Brno",
+      "team": "Nursing"
+    },
+    "createdAt": 1763300000000,
+    "descriptionPlain": "Night shifts in our Brno clinic.",
+    "description": "<div>Night shifts in our Brno clinic.</div>",
+    "id": "5c1f6a2e-3b2a-4d1e-9a51-0e1f2a3b4c5d",
+    "lists": [
+      {
+        "text": "Requirements",
+        "content": "<li>Registered nurse</li><li>Czech B2</li>"
+      }
+    ],
+    "text": "Registered Nurse",
+    "country": "CZ",
+    "workplaceType": "onsite",
+    "hostedUrl": "https://jobs.lever.co/beta/5c1f6a2e-3b2a-4d1e-9a51-0e1f2a3b4c5d",
+    "applyUrl": "https://jobs.lever.co/beta/5c1f6a2e-3b2a-4d1e-9a51-0e1f2a3b4c5d/apply"
+  },
+  {
+    "additional": "",
+    "categories": {
+      "commitment": "Full-time",
+      "location": "Berlin",
+      "team": "Nursing"
+    },
+    "createdAt": 1763300500000,
+    "description": "<div>Day shifts in Berlin.</div>",
+    "id": "9d8c7b6a-5f4e-4d3c-8b2a-1a0b9c8d7e6f",
+    "lists": [],
+    "text": "Nurse (Berlin)",
+    "country": "DE",
+    "workplaceType": "onsite",
+    "hostedUrl": "https://jobs.lever.co/beta/9d8c7b6a-5f4e-4d3c-8b2a-1a0b9c8d7e6f",
+    "applyUrl": "https://jobs.lever.co/beta/9d8c7b6a-5f4e-4d3c-8b2a-1a0b9c8d7e6f/apply"
+  }
+]

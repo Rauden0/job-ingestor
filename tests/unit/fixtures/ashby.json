@@ -1,0 +1,72 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "d7bb9504-494f-4213-b387-6b85631a532d",
+      "title": "Senior Backend Engineer, Core Services",
+      "department": "Engineering",
+      "team": "Foundation Engineering",
+      "employmentType": "FullTime",
+      "location": "Prague",
+      "secondaryLocations": [
+        {
+          "location": "Brno",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Czech Republic",
+              "addressLocality": "Brno"
+            }
+          }
+        },
+        {
+          "location": "Ostrava",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Czech Republic",
+              "addressLocality": "Ostrava"
+            }
+          }
+        }
+      ],
+      "publishedAt": "2026-04-20T14:29:27.594+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Hybrid",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "Prague",
+          "addressCountry": "Czech Republic",
+          "addressLocality": "Prague"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/apify/d7bb9504-494f-4213-b387-6b85631a532d",
+      "applyUrl": "https://jobs.ashbyhq.com/apify/d7bb9504-494f-4213-b387-6b85631a532d/application",
+      "descriptionHtml": "<p>Senior Backend Engineer, Core Services: shortened for the fixture.</p>",
+      "descriptionPlain": "Senior Backend Engineer, Core Services: shortened for the fixture."
+    },
+    {
+      "id": "920fd7b7-97b2-4407-9e1c-8dfd01b7afbc",
+      "title": "IT Administrator",
+      "department": "Engineering",
+      "team": "Engineering",
+      "employmentType": "FullTime",
+      "location": "Prague",
+      "secondaryLocations": [],
+      "publishedAt": "2026-11-10T09:54:11.024+00:00",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "OnSite",
+      "address": {
+        "postalAddress": {
+          "addressRegion": "Prague",
+          "addressCountry": "Czech Republic",
+          "addressLocality": "Prague"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/apify/920fd7b7-97b2-4407-9e1c-8dfd01b7afbc",
+      "applyUrl": "https://jobs.ashbyhq.com/apify/920fd7b7-97b2-4407-9e1c-8dfd01b7afbc/application",
+      "descriptionHtml": "<p>IT Administrator: shortened for the fixture.</p>",
+      "descriptionPlain": "IT Administrator: shortened for the fixture."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:tt="https://teamtailor.com/locations">
+  <channel>
+    <title>Teamtailor</title>
+    <description>Current job openings</description>
+    <link>https://career.teamtailor.com/jobs</link>
+    <item>
+      <title>Technology Partnerships Manager</title>
+      <description>&lt;p&gt;Technology Partnerships Manager: shortened for the fixture.&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Nov 2026 16:33:05 +0100</pubDate>
+      <link>https://career.teamtailor.com/jobs/8796302-technology-partnerships-manager</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>ec7d54b0-19bc-4177-b825-8f885fe647c0</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Stockholm</tt:name>
+          <tt:address>Östgötagatan 16</tt:address>
+          <tt:zip>116 21</tt:zip>
+          <tt:city>Stockholm</tt:city>
+          <tt:country>Sweden</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Integration Operations</tt:department>
+      <tt:role/>
+      <tt:division/>
+    </item>
+    <item>
+      <title>Senior Revenue Systems Administrator</title>
+      <description>&lt;p&gt;Senior Revenue Systems Administrator: shortened for the fixture.&lt;/p&gt;</description>
+      <pubDate>Wed, 14 Oct 2026 14:53:31 +0200</pubDate>
+      <link>https://career.teamtailor.com/jobs/8546174-senior-revenue-systems-administrator</link>
+      <remoteStatus>none</remoteStatus>
+      <guid>d093f095-043c-4d36-8f7b-13de98b3eab0</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Stockholm</tt:name>
+          <tt:address>Östgötagatan 16</tt:address>
+          <tt:zip>116 21</tt:zip>
+          <tt:city>Stockholm</tt:city>
+          <tt:country>Sweden</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>CRM</tt:department>
+      <tt:role/>
+      <tt:division/>
+    </item>
+  </channel>
+</rss>

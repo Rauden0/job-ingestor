@@ -1,0 +1,79 @@
+sources:
+  - {kind: greenhouse, slug: jamf, settings: {location_filter: "brno|czech"}}
+  - {kind: greenhouse, slug: bloomreach, settings: {location_filter: "czech|slovakia|remote"}}
+  - {kind: greenhouse, slug: shipmonk, settings: {location_filter: "czech|prague|remote"}}
+  - {kind: greenhouse, slug: jetbrains, settings: {location_filter: "prague|czech|remote"}}
+  - {kind: ashby, slug: kiwi, settings: {location_filter: "brno|prague|czech|remote"}}
+  - {kind: ashby, slug: apify, settings: {location_filter: "brno|prague|czech|remote"}}
+  - {kind: ashby, slug: gooddata, settings: {location_filter: "brno|prague|czech|remote"}}
+  - {kind: ashby, slug: satoshilabs, settings: {location_filter: "prague|czech|remote"}}
+  - kind: workday
+    slug: nxp
+    settings: {host: nxp.wd3.myworkdayjobs.com, site: careers, search_text: software, location_filter: brno}
+  - kind: workday
+    slug: thermofisher
+    settings: {host: thermofisher.wd5.myworkdayjobs.com, site: ThermoFisherCareers, search_text: Brno, location_filter: brno}
+  - kind: workday
+    slug: redhat
+    settings: {host: redhat.wd5.myworkdayjobs.com, site: Jobs, search_text: Brno, location_filter: brno}
+
+  - kind: jobscz
+    slug: python-brno
+    settings: {source_key: jobs.cz, search_text: python, locality: brno, max_pages: 3}
+  - kind: jobscz
+    slug: backend-brno
+    settings: {source_key: jobs.cz, search_text: backend, locality: brno, max_pages: 2}
+  - kind: jobscz
+    slug: data-brno
+    settings: {source_key: jobs.cz, search_text: data engineer, locality: brno, max_pages: 1}
+
+  # Every occupation, not only software: all listings in the two biggest cities, plus searches
+  # for common jobs so they are crawled even when the city-wide pages cut off.
+  - kind: jobscz
+    slug: all-brno
+    settings: {source_key: jobs.cz, search_text: "", locality: brno, max_pages: 15}
+  - kind: jobscz
+    slug: all-praha
+    settings: {source_key: jobs.cz, search_text: "", locality: praha, max_pages: 15}
+  - {kind: jobscz, slug: sestra-brno, settings: {source_key: jobs.cz, search_text: zdravotní sestra, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: lekar-brno, settings: {source_key: jobs.cz, search_text: lékař, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: uklid-brno, settings: {source_key: jobs.cz, search_text: úklid, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: ridic-brno, settings: {source_key: jobs.cz, search_text: řidič, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: sklad-brno, settings: {source_key: jobs.cz, search_text: skladník, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: kuchar-brno, settings: {source_key: jobs.cz, search_text: kuchař, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: elektrikar-brno, settings: {source_key: jobs.cz, search_text: elektrikář, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: ucetni-brno, settings: {source_key: jobs.cz, search_text: účetní, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: prodavac-brno, settings: {source_key: jobs.cz, search_text: prodavač, locality: brno, max_pages: 2}}
+  - {kind: jobscz, slug: ucitel-brno, settings: {source_key: jobs.cz, search_text: učitel, locality: brno, max_pages: 2}}
+
+  - {kind: greenhouse, slug: canonical, settings: {location_filter: "emea|europe"}}
+  - {kind: greenhouse, slug: gitlab, settings: {location_filter: "emea|europe|remote"}}
+  - {kind: lever, slug: oxylabs}
+  - {kind: ashby, slug: resend, settings: {location_filter: "europe"}}
+  - {kind: ashby, slug: supabase}
+  - {kind: ashby, slug: sentry, settings: {location_filter: "europe|emea|remote"}}
+  - {kind: ashby, slug: clickhouse, settings: {location_filter: "europe|emea|remote"}}
+  - {kind: ashby, slug: surfshark, settings: {location_filter: "europe|remote"}}
+  - {kind: ashby, slug: pleo, settings: {location_filter: "europe|remote"}}
+  - {kind: ashby, slug: elevenlabs, settings: {location_filter: "europe|remote"}}
+  - {kind: ashby, slug: temporal, settings: {location_filter: "europe|emea|remote"}}
+
+  - {kind: remotive, slug: remotive-software-dev, settings: {category: software-development, location_filter: "europe|worldwide|anywhere|czech"}}
+  - {kind: arbeitnow, slug: arbeitnow, settings: {location_filter: "remote", max_pages: 5}}
+  - {kind: remoteok, slug: remoteok, settings: {location_filter: "europe|worldwide|anywhere"}}
+
+  - {kind: greenhouse, slug: productboard, settings: {location_filter: "prague|czech|remote"}}
+  - kind: workday
+    slug: gen
+    settings: {host: gen.wd1.myworkdayjobs.com, site: careers, search_text: Czech, location_filter: "prague|brno|czech"}
+  - kind: jobscz
+    slug: seznam
+    settings: {source_key: jobs.cz, search_text: Seznam.cz, locality: praha, max_pages: 2}
+  # jobs.sap.com's postings come from this SmartRecruiters board; its sitemap URLs name no place.
+  # Google's job pages carry no JSON-LD, so no adapter here can read them.
+  - kind: smartrecruiters
+    slug: SAPITBusinessSysteme
+    settings: {location_filter: "prague|praha|brno", max_pages: 15}
+  - kind: sitemap
+    slug: startupjobs
+    settings: {source_key: startupjobs.cz, sitemap_url: "https://www.startupjobs.cz/sitemap_index.xml", url_pattern: "/nabidka/", max_pages: 200}

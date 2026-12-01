@@ -1,0 +1,101 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6135046004&gh_jid=6135046004",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": true,
+          "requires_processing_consent": false,
+          "requires_retention_consent": true,
+          "retention_period": 365,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5195709004,
+      "location": {
+        "name": "Brno, Czechia"
+      },
+      "metadata": null,
+      "id": 6135046004,
+      "updated_at": "2026-09-03T11:43:27-04:00",
+      "requisition_id": "2560",
+      "title": "Senior Software Engineer (Swift)",
+      "company_name": "Jamf",
+      "first_published": "2026-08-18T07:51:56-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;p&gt;Senior Software Engineer (Swift): shortened for the fixture.&lt;/p&gt;",
+      "departments": [
+        {
+          "id": 4019593004,
+          "name": "Engineering",
+          "child_ids": [],
+          "parent_id": 4019592004
+        }
+      ],
+      "offices": [
+        {
+          "id": 4010232004,
+          "name": "Brno, Czechia",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 4010203004
+        }
+      ],
+      "ai_disclaimer": "<p>Shortened for the fixture.</p>",
+      "include_ai_disclaimer": true,
+      "ai_opt_out_request_url": "http://app4.greenhouse.io/ai_opt_out_request/job_post/6135046004/ai_opt_out"
+    },
+    {
+      "absolute_url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6233018004&gh_jid=6233018004",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5231745004,
+      "location": {
+        "name": "Sydney, Australia"
+      },
+      "metadata": null,
+      "id": 6233018004,
+      "updated_at": "2026-10-22T20:54:35-04:00",
+      "requisition_id": "2631",
+      "title": "Account Executive, Commercial, ANZ  ",
+      "company_name": "Jamf",
+      "first_published": "2026-10-22T20:54:35-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;p&gt;Account Executive, Commercial, ANZ: shortened for the fixture.&lt;/p&gt;",
+      "departments": [
+        {
+          "id": 4019581004,
+          "name": "Sales",
+          "child_ids": [],
+          "parent_id": 4019580004
+        }
+      ],
+      "offices": [
+        {
+          "id": 4010211004,
+          "name": "Sydney, Australia",
+          "location": null,
+          "child_ids": [],
+          "parent_id": 4010187004
+        }
+      ],
+      "ai_disclaimer": "<p>Shortened for the fixture.</p>",
+      "include_ai_disclaimer": true,
+      "ai_opt_out_request_url": "http://app4.greenhouse.io/ai_opt_out_request/job_post/6233018004/ai_opt_out"
+    }
+  ],
+  "meta": {
+    "total": 2
+  }
+}
